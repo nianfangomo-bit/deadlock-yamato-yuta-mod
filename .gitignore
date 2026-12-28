@@ -1,0 +1,25 @@
+# Ignore heavy local tools, extracted game files, raw downloads and compiled VPK binaries
+tools/
+extracted/
+extracted_3d/
+extracted_3d_raw/
+extracted_3d_meta/
+raw_assets/
+addon_src/
+dist/
+*.vpk
+*.7z
+*.zip
+*.exe
+*.dll
+*.fbx
+*.glb
+*.wav
+*.mp3
+*.vmdl_c
+*.vtex_c
+*.vmat_c
+*.vpcf_c
+*.vsnd_c
+*.vsndevts_c
+__pycache__/
